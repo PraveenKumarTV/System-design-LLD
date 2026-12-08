@@ -1,3 +1,4 @@
+
 # Parking Lot Management System – LLD
 
 ## 1. Overview
@@ -201,9 +202,7 @@ In the object-oriented approach, relationships are established using object refe
 
 ## 5. Class Diagram
 
-mermaid
-
-```
+```mermaid
 classDiagram
     class ParkingLot {
         -String id
@@ -261,7 +260,6 @@ classDiagram
     ParkingSpot "1" -- "0..*" Ticket
     ParkingService ..> ParkingLot
     ParkingService ..> Ticket
-
 ```
 
 ### Relationship Explanation
